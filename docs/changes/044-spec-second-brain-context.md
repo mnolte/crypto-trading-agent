@@ -5,7 +5,7 @@ title: Second brain context
 status: merged
 issue: 115
 kickoff: —
-spec_prs: []
+spec_prs: [116]
 build_prs: []
 ---
 
