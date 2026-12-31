@@ -24,6 +24,14 @@ The spec wins on behaviour; the design wins on look and wording. If they disagre
 follow the spec on behaviour and the design on look, and list the difference in the PR
 under "Design differences" or "Deviations from the spec".
 
+## Second brain
+
+Marc keeps the overview of all projects in `mnolte/second-brain-notes`. This project's note is `notes/projects/crypto-trading-agent.md` there.
+
+- Before you start, read that note and follow "A work session" in the `AGENTS.md` of that repository, also when you finish.
+- The note is a summary. This repository stays the source of truth for behaviour, work items and their status; don't copy those into the note.
+- If you can't reach that repository, tell Marc at the start and continue with your task.
+
 ## How to work
 
 - **One work item per PR.** Build plan items go in the order of the spec's "Build
