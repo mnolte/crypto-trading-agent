@@ -97,7 +97,9 @@ test.describe("Universe screen", () => {
     await expect(page.getByText("Today's check")).toBeVisible();
     await expect(page.getByText("Data sync")).toBeVisible();
     await expect(page.getByText("How the check works")).toBeVisible();
-    // The sim universe is small: every group fits, no fold rows.
+    // The active group folds after 6 rows and sorts by 30-day volume, which
+    // follows the clock in the sim market: search, so BTC shows at any rank.
+    await page.getByLabel("Find a market").fill("BTC");
     await expect(
       page.getByRole("row").filter({ hasText: "BTC-EUR" }),
     ).toBeVisible();
